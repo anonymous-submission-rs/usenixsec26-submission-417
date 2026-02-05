@@ -1,0 +1,13 @@
+[driver_bench] progress i=20 elapsed_ms=20 qps~998.2
+[driver_bench] progress i=40 elapsed_ms=53 qps~748.3
+[driver_bench] progress i=60 elapsed_ms=75 qps~794.2
+[driver_bench] progress i=80 elapsed_ms=96 qps~826.4
+[driver_bench] progress i=100 elapsed_ms=117 qps~854.3
+[driver_bench] progress i=120 elapsed_ms=139 qps~861.2
+[driver_bench] progress i=140 elapsed_ms=162 qps~860.6
+[driver_bench] progress i=160 elapsed_ms=181 qps~881.3
+[driver_bench] progress i=180 elapsed_ms=208 qps~862.9
+[driver_bench] progress i=200 elapsed_ms=227 qps~880.5
+wrote CSV: artifacts/diag50_nodelay/driver/out_nodelay.csv
+samples=180 warmup=20 elapsed_ms=227 qps~880.4
+end_to_end_us p50=752 p95=919 p99=5651 max=12369

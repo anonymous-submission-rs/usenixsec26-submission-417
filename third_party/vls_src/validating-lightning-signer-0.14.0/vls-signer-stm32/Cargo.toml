@@ -1,0 +1,94 @@
+[package]
+name = "vls-signer-stm32"
+version = "0.1.0"
+authors = ["Ken Sedgwick <ken@bonsai.com>", "Devrandom <c1.devrandom@niftybox.net>"]
+edition = "2021"
+build = "build.rs"
+
+[dependencies]
+embedded-hal = "0.2"
+nb = "1"
+cortex-m = "0.7"
+cortex-m-rt = "0.7"
+alloc-cortex-m = { version = "0.4.1" }
+display-interface = { version = "0.4.1", optional = true }
+stm32f4 = "0.15.1"
+embedded-graphics = "0.7.1"
+st7789 = { version = "0.6.1", default-features = false, features = ["graphics", "buffer"] }
+rtt-target = { version = "0.3.1", features = ["cortex-m"] }
+profont = "0.6"
+panic-probe = { version = "0.2", features = ["print-rtt"] }
+rand_core = "0.6.0"
+log = "0.4"
+usb-device = "0.2.5"
+usbd-serial = "0.1.0"
+fugit = "0.3"
+vls-protocol-signer = { path = "../vls-protocol-signer", default-features = false, features = ["no-std", "secp-lowmemory", "tracker_size_workaround", "timeless_workaround"] }
+vls-persist = { path = "../vls-persist", default-features = false, features = ["no-std"] }
+vls-protocol = { path = "../vls-protocol", default-features = false, features = ["no-std"] }
+serde_json = { version = "1.0", default-features = false, features = ["alloc"] }
+hex = { version = "0.4", default-features = false }
+
+# ft6x06 = "0.1.2"
+ft6x06 = { git = "https://github.com/Srg213/ft6x06.git", tag = "v0.1.2" }
+# ft6x06 = { path = "../../../ft6x06" }
+
+[dependencies.fatfs]
+git = "https://github.com/rafalh/rust-fatfs.git"
+version = "0.4"
+default-features = false
+features = [
+    "alloc",
+    "lfn",
+#    "log_level_trace"
+]
+
+[dependencies.stm32f4xx-hal]
+version = "0.14"
+features = ["fsmc_lcd", "fsmc", "sdio", "sdio-host", "otg-fs", "usb_fs"]
+
+[features]
+default = ["stm32f413"]
+stm32f412 = ["stm32f4xx-hal/stm32f412"]
+stm32f413 = ["stm32f4xx-hal/stm32f413"]
+trace = []
+debug = ["vls-protocol-signer/debug", "log/max_level_debug"]
+info = ["log/max_level_info"]
+# block if probe log is full, so we don't lose messages when debugging with RTT
+rtt_block = []
+# dangerous, only for testing
+log-secrets = ["vls-protocol/log-secrets"]
+developer = ["vls-protocol/developer", "vls-protocol-signer/developer"]
+
+log_pretty_print = ["vls-protocol-signer/log_pretty_print"]
+
+[[bin]]
+name = "demo_signer"
+path = "src/demo_signer_main.rs"
+required-features = ["developer"]
+
+[[bin]]
+name = "test"
+path = "src/test_main.rs"
+
+[[bin]]
+name = "bench"
+path = "src/bench_crypto.rs"
+
+[profile.dev]
+opt-level = "z"
+debug = 2
+# lto = true
+
+[profile.release]
+opt-level = "z"
+debug = 1
+# lto = true
+codegen-units = 1
+
+# helpful: https://github.com/johnthagen/min-sized-rust
+# `lto = true` reduces from 1030 -> 873
+# `codegen-units` reduces from 873 -> 855
+
+# 2023-07-12: turning lto off because truncated backtraces ([#352])
+# 977 KiB -> 1124KiB

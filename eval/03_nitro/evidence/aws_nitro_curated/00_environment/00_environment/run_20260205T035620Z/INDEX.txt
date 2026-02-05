@@ -1,0 +1,21 @@
+Provenance bundle created:
+  00_environment/run_20260205T035620Z
+
+Files:
+total 120K
+drwxr-xr-x. 2 ec2-user ec2-user  16K Feb  5 03:56 .
+drwxr-xr-x. 3 ec2-user ec2-user   34 Feb  5 03:56 ..
+-rw-r--r--. 1 ec2-user ec2-user  45K Feb  3 13:00 Cargo.lock
+-rw-r--r--. 1 ec2-user ec2-user   60 Jan 30 04:17 Cargo.toml
+-rw-r--r--. 1 ec2-user ec2-user   73 Feb  5 03:56 INDEX.txt
+-rw-r--r--. 1 ec2-user ec2-user 1.5K Feb  5 03:56 binaries.txt
+-rwxr-xr-x. 1 ec2-user ec2-user 4.3K Feb  5 03:56 collect_provenance.sh
+-rw-r--r--. 1 ec2-user ec2-user    0 Feb  5 03:56 describe_enclaves.err
+-rw-r--r--. 1 ec2-user ec2-user  716 Feb  5 03:56 describe_enclaves.json
+-rw-r--r--. 1 ec2-user ec2-user  267 Feb  5 03:56 inputs_sha256.txt
+-rw-r--r--. 1 ec2-user ec2-user   24 Feb  5 03:56 instance_meta.txt
+-rw-r--r--. 1 ec2-user ec2-user  252 Feb  5 03:56 release_archive_sha256.txt
+-rw-r--r--. 1 ec2-user ec2-user 1.3K Feb  3 13:21 remote-signer.Cargo.toml
+-rw-r--r--. 1 ec2-user ec2-user  146 Feb  5 03:56 source_fingerprint.txt
+-rw-r--r--. 1 ec2-user ec2-user 4.1K Feb  5 03:56 system.txt
+-rw-r--r--. 1 ec2-user ec2-user  175 Feb  5 03:56 toolchain.txt

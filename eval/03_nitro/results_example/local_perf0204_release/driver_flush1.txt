@@ -1,0 +1,2 @@
+samples=18000 warmup=2000 elapsed_ms=341675 qps~58.5
+end_to_end_us p50=12514 p95=15161 p99=20387 max=243388

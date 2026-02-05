@@ -1,0 +1,15 @@
+# Build artifacts
+/target/
+
+# macOS noise
+.DS_Store
+__MACOSX/
+._*
+
+# Prototype run outputs (store raw artifacts as GitHub Release assets)
+/results/perf/*.tar.gz
+/results/perf/local_tcp_*
+/results/perf/**/run.jsonl
+
+# Local tmp files (never commit)
+/tmp/

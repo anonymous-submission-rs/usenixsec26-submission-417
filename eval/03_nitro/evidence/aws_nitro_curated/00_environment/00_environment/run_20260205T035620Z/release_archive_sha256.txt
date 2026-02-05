@@ -1,0 +1,3 @@
+release_archive_sha256 (best-effort):
+--- /home/ec2-user/Nitrousenixsec26_artifacts_remote_signer_v6_02041720.zip
+027bdd75380bdd842a96fda8bd63dd78eacbf44e4084dcf86c3b463c963d70fd  /home/ec2-user/Nitrousenixsec26_artifacts_remote_signer_v6_02041720.zip

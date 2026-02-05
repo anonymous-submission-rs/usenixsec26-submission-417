@@ -1,0 +1,26 @@
+code_release_zip_sha256: 43075f29b2a65863cb9ff75f76075b11132b5a7bbe8b5bb3c63f4d0ba8ca63cc
+cargo_lock_sha256: db18e4453a0d55766c1df08d6812ef524c5162fdcc48d24f9fefd31c698cfc36
+
+=== meta ===
+date: 2026-02-04
+uname: Linux ip-172-31-10-210.ap-northeast-1.compute.internal 6.1.159-182.297.amzn2023.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Jan 12 11:34:58 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+=== os-release ===
+NAME="Amazon Linux"
+VERSION="2023"
+ID="amzn"
+ID_LIKE="fedora"
+VERSION_ID="2023"
+PLATFORM_ID="platform:al2023"
+PRETTY_NAME="Amazon Linux 2023.10.20260120"
+ANSI_COLOR="0;33"
+CPE_NAME="cpe:2.3:o:amazon:amazon_linux:2023"
+HOME_URL="https://aws.amazon.com/linux/amazon-linux-2023/"
+DOCUMENTATION_URL="https://docs.aws.amazon.com/linux/"
+SUPPORT_URL="https://aws.amazon.com/premiumsupport/"
+BUG_REPORT_URL="https://github.com/amazonlinux/amazon-linux-2023"
+VENDOR_NAME="AWS"
+VENDOR_URL="https://aws.amazon.com/"
+SUPPORT_END="2029-06-30"
+=== nitro-cli ===
+Nitro CLI 1.4.4
+=== instance ===

@@ -1,0 +1,49 @@
+{
+  "rs": {
+    "path": "remote-signer/src",
+    "rust_files": 5,
+    "sloc": 892,
+    "fn_count": 47,
+    "check_fn_count": 7
+  },
+  "vls": {
+    "path_requested": "/mnt/data/work/third_party/vls_src",
+    "path_resolved": "/mnt/data/work/third_party/vls_src/validating-lightning-signer-0.14.0",
+    "signer_scope": {
+      "roots_measured": [
+        "/mnt/data/work/third_party/vls_src/validating-lightning-signer-0.14.0/vls-core/src",
+        "/mnt/data/work/third_party/vls_src/validating-lightning-signer-0.14.0/vls-protocol-signer/src",
+        "/mnt/data/work/third_party/vls_src/validating-lightning-signer-0.14.0/vls-frontend/src"
+      ],
+      "rust_files": 64,
+      "sloc": 31362,
+      "fn_count": 1516,
+      "check_fn_count": 127
+    },
+    "repo_scope": {
+      "rust_files": 194,
+      "sloc": 52006,
+      "fn_count": 2618,
+      "check_fn_count": 138
+    }
+  },
+  "comparison": {
+    "signer_scope": {
+      "sloc_reduction": 0.9715579363560998,
+      "fn_reduction": 0.9689973614775725,
+      "check_fn_reduction": 0.9448818897637795
+    },
+    "repo_scope": {
+      "sloc_reduction": 0.9828481329077414,
+      "fn_reduction": 0.9820473644003056,
+      "check_fn_reduction": 0.9492753623188406
+    }
+  },
+  "notes": [
+    "SLOC excludes blank lines, // comments, and block-comment-only lines (heuristic).",
+    "fn_count is regex-based; it approximates Rust function items.",
+    "check_fn_count is a heuristic: fn names with prefixes check_/verify_/validate_/policy_.",
+    "VLS signer-scope roots default to: vls-core/src, vls-protocol-signer/src, vls-frontend/src; falls back to src/ or repo root.",
+    "When VLS is vendored under a versioned subdirectory, the script resolves the actual repo root automatically."
+  ]
+}

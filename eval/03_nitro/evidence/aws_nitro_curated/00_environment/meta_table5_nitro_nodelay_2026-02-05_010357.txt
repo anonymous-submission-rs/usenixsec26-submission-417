@@ -1,0 +1,11 @@
+experiment: table5_nitro_nodelay
+date: 2026-02-05 010357
+cid_arg: 16
+code_release_zip_sha256: 43075f29b2a65863cb9ff75f76075b11132b5a7bbe8b5bb3c63f4d0ba8ca63cc
+cargo_lock_sha256: db18e4453a0d55766c1df08d6812ef524c5162fdcc48d24f9fefd31c698cfc36
+uname: Linux ip-172-31-10-210.ap-northeast-1.compute.internal 6.1.159-182.297.amzn2023.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Jan 12 11:34:58 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+nitro-cli: Nitro CLI 1.4.4
+rustc: (not recorded in original run; see 00_environment/collect_provenance.sh)
+cargo: (not recorded in original run; see 00_environment/collect_provenance.sh)
+driver_bench nodelay symbol:
+_ZN3std3net3tcp9TcpStream11set_nodelay17h5b993efb5cca5935E

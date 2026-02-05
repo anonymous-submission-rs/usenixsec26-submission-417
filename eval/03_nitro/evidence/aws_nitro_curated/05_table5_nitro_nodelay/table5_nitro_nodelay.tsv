@@ -1,0 +1,4 @@
+mode	flush_every	samples	warmup	elapsed_ms	qps	p50_us	p95_us	p99_us	max_us
+nitro_vsock_nodelay	1	18000	2000	20919	956.1	744	814	7232	13587
+nitro_vsock_nodelay	10	18000	2000	20937	955.2	748	820	6986	16952
+nitro_vsock_nodelay	100	18000	2000	21213	942.8	748	825	7281	14542

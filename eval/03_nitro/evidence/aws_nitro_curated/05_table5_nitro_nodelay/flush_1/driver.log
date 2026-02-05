@@ -1,0 +1,13 @@
+[driver_bench] progress i=2000 elapsed_ms=2120 qps~943.2
+[driver_bench] progress i=4000 elapsed_ms=4224 qps~946.8
+[driver_bench] progress i=6000 elapsed_ms=6343 qps~945.9
+[driver_bench] progress i=8000 elapsed_ms=8428 qps~949.2
+[driver_bench] progress i=10000 elapsed_ms=10526 qps~949.9
+[driver_bench] progress i=12000 elapsed_ms=12622 qps~950.7
+[driver_bench] progress i=14000 elapsed_ms=14664 qps~954.7
+[driver_bench] progress i=16000 elapsed_ms=16740 qps~955.8
+[driver_bench] progress i=18000 elapsed_ms=18846 qps~955.1
+[driver_bench] progress i=20000 elapsed_ms=20919 qps~956.1
+wrote CSV: artifacts/table5_nitro_nodelay_2026-02-05_010357/flush_1/driver/out.csv
+samples=18000 warmup=2000 elapsed_ms=20919 qps~956.1
+end_to_end_us p50=744 p95=814 p99=7232 max=13587

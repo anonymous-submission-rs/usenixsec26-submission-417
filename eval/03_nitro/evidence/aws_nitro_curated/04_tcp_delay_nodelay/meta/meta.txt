@@ -1,0 +1,14 @@
+experiment: diag50_nodelay
+Thu Feb  5 00:34:09 UTC 2026
+
+git_rev:
+
+driver_bench build:
+cargo build --release --bin driver_bench --features bench
+
+nodelay present in binary:
+_ZN3std3net3tcp9TcpStream11set_nodelay17h5b993efb5cca5935E
+
+instance:
+
+region:

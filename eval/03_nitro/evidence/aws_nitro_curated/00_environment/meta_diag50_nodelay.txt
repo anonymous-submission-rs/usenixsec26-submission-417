@@ -1,0 +1,7 @@
+experiment: diag50_nodelay
+Thu Feb  5 00:34:09 UTC 2026
+code_release_zip_sha256: 43075f29b2a65863cb9ff75f76075b11132b5a7bbe8b5bb3c63f4d0ba8ca63cc
+cargo_lock_sha256: db18e4453a0d55766c1df08d6812ef524c5162fdcc48d24f9fefd31c698cfc36
+nodelay present in binary:
+_ZN3std3net3tcp9TcpStream11set_nodelay17h5b993efb5cca5935E
+rustc/cargo versions: (not recorded; see 00_environment/collect_provenance.sh)

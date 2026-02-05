@@ -1,0 +1,7 @@
+[driver_bench] progress i=1 elapsed_ms=1 qps~758.8
+[driver_bench] progress i=2 elapsed_ms=50 qps~39.6
+[driver_bench] progress i=3 elapsed_ms=100 qps~29.9
+[driver_bench] progress i=4 elapsed_ms=150 qps~26.6
+[driver_bench] progress i=5 elapsed_ms=200 qps~24.9
+samples=5 warmup=0 elapsed_ms=200 qps~24.9
+end_to_end_us p50=1155 p95=1214 p99=1214 max=1214

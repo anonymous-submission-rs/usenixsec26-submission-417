@@ -1,0 +1,14 @@
+sha256 of binaries:
+5b87a762b25e19b8e5ed6ae84e87cd3f3a85d24a1d630c0c5902bedcdfe46e53  target/release/driver_bench
+e83a0a945dcef11b254fa5a26b5d07c72ff8a8c43c24530e0862d30ceda53dd0  target/release/bridge_sim
+f1c5f2fa8b039559eae36ec3f86f7fd10d8ed8c16385806032b7a3dbff8907fb  target/release/rs_httpd
+f3d18165db4780db434ee7920f3dcf47139d1f8d0bbd74d3c84a50cd83937cb4  target/release/teenode_sim
+
+sha256 of teenode.eif:
+22e7dd517560ab80cb285bc57fa875700dc55eed4c4c95dd6894b905dc0f84c5  teenode.eif
+
+file(1) output:
+target/release/driver_bench: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=d4858acebd25d4ea599f5a00e938613d414af658, not stripped
+target/release/bridge_sim: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=0bd9e4d4260e6c0523460c0cdb05d1f1341b16c5, not stripped
+target/release/rs_httpd: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=36794f36fde3f35d7180dc1c4467cc42672945af, not stripped
+target/release/teenode_sim: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=9b233c4b3a42b49460a722ad17f57e90aa44d9f5, not stripped

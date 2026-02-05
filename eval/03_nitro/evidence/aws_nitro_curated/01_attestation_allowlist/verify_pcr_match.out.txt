@@ -1,0 +1,6 @@
+hash_alg_allowlist: sha384
+hash_alg_enclave  : Sha384 { ... }
+PCR0 match: True
+PCR1 match: True
+PCR2 match: True
+OVERALL_MATCH: YES

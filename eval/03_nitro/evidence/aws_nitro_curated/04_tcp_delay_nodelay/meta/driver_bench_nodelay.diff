@@ -1,0 +1,10 @@
+--- remote-signer/src/bin/driver_bench.rs.nodelay	2026-02-05 00:46:11.131065493 +0000
++++ remote-signer/src/bin/driver_bench.rs	2026-02-05 00:51:11.751646460 +0000
+@@ -180,7 +180,6 @@
+ 
+     let mut stream =
+         TcpStream::connect(&driver_addr).unwrap_or_else(|e| panic!("connect {driver_addr} failed: {e}"));
++    stream.set_nodelay(true).unwrap();
+     stream.set_read_timeout(Some(Duration::from_millis(timeout_ms))).ok();
+ 
+     // (trace_id, end_to_end_us, hashchain_us, rs_http_us, persist_us, fsync_count)

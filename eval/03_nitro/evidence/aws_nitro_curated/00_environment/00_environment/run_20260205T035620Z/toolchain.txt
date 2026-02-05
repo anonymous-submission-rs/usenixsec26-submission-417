@@ -1,0 +1,14 @@
+rustc:
+rustc 1.93.0 (254b59607 2026-01-19)
+
+cargo:
+cargo 1.93.0 (083ac5135 2025-12-15)
+
+rustup:
+rustup 1.28.2 (e4f3ad6f8 2025-04-28)
+
+nitro-cli:
+Nitro CLI 1.4.4
+
+jq:
+jq-1.7.1

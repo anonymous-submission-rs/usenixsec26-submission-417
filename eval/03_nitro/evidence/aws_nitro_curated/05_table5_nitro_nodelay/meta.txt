@@ -1,0 +1,10 @@
+experiment: table5_nitro_nodelay
+date: 2026-02-05 010357
+cid_arg: 16
+git_rev: (no git)
+uname: Linux ip-172-31-10-210.ap-northeast-1.compute.internal 6.1.159-182.297.amzn2023.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Jan 12 11:34:58 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+nitro-cli: Nitro CLI 1.4.4
+instance_type: 
+region: 
+driver_bench nodelay symbol:
+_ZN3std3net3tcp9TcpStream11set_nodelay17h5b993efb5cca5935E
